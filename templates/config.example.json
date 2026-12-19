@@ -1,0 +1,35 @@
+{
+  "accounts": {
+    "account-a": {
+      "label": "Main account",
+      "max_trials_per_day": 2
+    },
+    "account-b": {
+      "label": "Second account",
+      "max_trials_per_day": 2
+    },
+    "account-c": {
+      "label": "Third account",
+      "max_trials_per_day": 1
+    }
+  },
+  "approval_required_per_post": true,
+  "bulk_auto_post": false,
+  "check_times": [
+    "30m",
+    "24h",
+    "7d"
+  ],
+  "cross_post_platforms": [
+    "tiktok",
+    "youtube_shorts",
+    "facebook",
+    "threads",
+    "linkedin"
+  ],
+  "thresholds": {
+    "tier1": 1000,
+    "tier2": 5000,
+    "tier3": 10000
+  }
+}

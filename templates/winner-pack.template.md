@@ -1,0 +1,11 @@
+# Winner pack
+- Hook:
+- Trial result: views at check
+- Video file:
+- Cover text:
+- Approved by user: [ ] yes, date:
+- [ ] TikTok native upload + caption
+- [ ] YouTube Shorts native upload + caption
+- [ ] Facebook Reels native upload + caption
+- [ ] Threads native upload + caption
+- [ ] LinkedIn native upload + caption
