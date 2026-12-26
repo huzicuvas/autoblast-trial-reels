@@ -6,9 +6,7 @@
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-blue.svg)](#install)
 [![Stars](https://img.shields.io/github/stars/huzicuvas/autoblast-trial-reels?style=social)](https://github.com/huzicuvas/autoblast-trial-reels/stargazers)
 
-<!-- Screenshot placeholder: add docs/hero.png (1280x640) showing the skill output, then uncomment:
-![Autoblast Trial Reels in action](docs/hero.png)
--->
+![Autoblast Trial Reels](docs/hero.png)
 
 ## Why this exists
 
@@ -81,3 +79,27 @@ If this saved you one bad output, a star helps other builders find it. ⭐
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Use with any AI
+
+This skill is AI-agnostic. The same instructions work in Muse, ChatGPT, Gemini, Cursor, Windsurf, Copilot, or any chat AI — pick your route:
+
+### Claude Code / Claude.ai
+Copy this folder into your skills directory (Claude Code: `~/.claude/skills/autoblast-trial-reels/`), or upload `SKILL.md` as a Claude.ai Skill / project knowledge. Trigger it by name: “autoblast-trial-reels”.
+
+### ChatGPT (Custom GPT / Instructions)
+Create a Custom GPT (or paste into Custom Instructions) and paste the full contents of [`PROMPT.md`](PROMPT.md) as its instructions. No code needed.
+
+### Gemini (Gems)
+Create a Gem and paste the full contents of [`PROMPT.md`](PROMPT.md) as the Gem's instructions.
+
+### Cursor / Windsurf
+Add `PROMPT.md` as a rule: Cursor → `.cursor/rules/autoblast-trial-reels.mdc`; Windsurf → `.windsurf/rules/autoblast-trial-reels.md`. Or reference it with `@PROMPT.md` in chat.
+
+### Muse
+Paste `PROMPT.md` into `.github/muse-instructions.md`, or attach it in Copilot Chat.
+
+### Any other AI (generic system prompt)
+Paste the full contents of [`PROMPT.md`](PROMPT.md) as the system prompt / first message, then give your request. Works with any model that follows instructions.
+
+> `SKILL.md` is the canonical version (standard skill frontmatter). `PROMPT.md` is the same behaviour as a copy-paste prompt with no platform-specific wording.

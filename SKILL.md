@@ -1,6 +1,9 @@
 ---
 name: autoblast-trial-reels
 description: Trial-Reels testing system — queue creative variants per account, post as Instagram Trial Reels (approval-gated), check views at 30min/24h/7d against thresholds, prepare cross-post winner packs, and log loser analysis to improve next hooks. Use when the user wants to test reel hooks/creatives, decide what to cross-post, or run content queues.
+license: MIT
+author: Huzaifa Imran (github.com/huzicuvas)
+version: 1.1.0
 ---
 
 # Autoblast Trial Reels
